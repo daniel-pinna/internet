@@ -1,2 +1,9 @@
-# internet
-Resumo de texto sobre como a internet funciona
+# O que é a internet?
+A internet é uma rede global de computadores interconectados que utilizam protocolos TCP/IP. As solicitações trafegam por ISPs (Internet Service Provider - Provedor de Serviços de Internet) até servidores DNS (Domain Name Service - Sistema de Nomes de Domínios) para conversão do domínio em um IP e, em seguida, são roteadas pelas redes por meio de roteadores até os servidores de destino. Isso permite uma comunicação global dinâmica e descentralizada.
+
+## Como a internet funciona?
+O núcleo da internet é uma rede global de roteadores interconectados, responsáveis ​​por direcionar o tráfego entre diferentes dispositivos e sistemas. Quando você envia dados pela internet, eles são divididos em pequenos pacotes que são enviados do seu dispositivo para um roteador. O roteador examina o pacote e o encaminha para o próximo roteador no caminho em direção ao seu destino. Esse processo continua até que o pacote chegue ao seu destino final.
+
+Para garantir que os pacotes sejam enviados e recebidos corretamente, a internet utiliza uma variedade de protocolos, incluindo o Protocolo de Internet (IP) e o Protocolo de Controle de Transmissão (TCP). O IP é responsável por rotear os pacotes para o destino correto, enquanto o TCP garante que os pacotes sejam transmitidos de forma confiável e na ordem correta.
+
+Além desses protocolos principais, há uma ampla gama de outras tecnologias e protocolos usados ​​para permitir a comunicação e a troca de dados pela internet, incluindo o Sistema de Nomes de Domínio (DNS), o Protocolo de Transferência de Hipertexto (HTTP) e o protocolo Secure Sockets Layer/Transport Layer Security (SSL/TLS). Como desenvolvedor, é importante ter um conhecimento sólido de como essas diferentes tecnologias e protocolos funcionam em conjunto para permitir a comunicação e a troca de dados pela internet.
